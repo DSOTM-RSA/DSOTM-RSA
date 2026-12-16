@@ -7,9 +7,7 @@
 
 - :euro: I’m working as a Lead Functional Consultant (Data & AI) with a focus on the development/integration of Gen-AI solutions. 
 
-- ✈️ Diverted into "no-JS" web-development - just [FastAPI](https://fastapi.tiangolo.com/) and [HTMX](https://htmx.org/) = 🎉.
-
-- 🔍: Now focusing on spec-driven development with herdr (powered by Claude) for GCP and Cloudflare, with ocassional ~~Go!~~  Python & Flutter ~~Dart~~.  
+- 🔍: Now focusing on spec-driven development with Claude for GCP and Cloudflare. 
 
 - 🎹: In my free time, I like to travel, love everthing to do with music, and build personal projects.
 
@@ -23,7 +21,6 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="40" height="40" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg"  width="40" height="40" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/htmx/htmx-original.svg" width="40" height="40" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="40" height="40" />
   
   
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azure/azure-original.svg" width="40" height="40" />
@@ -31,16 +28,3 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="40" height="40" />
   
 </div>
-
-
-
-
-
-
-<!--
-**DSOTM-RSA/DSOTm-RSA** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
